@@ -1,31 +1,28 @@
 # Sahanaz AI — Open Beta
 
-这个**公开仓库只负责开放测试分发**，不是产品源代码仓库，也不是授权服务器。
+这是 Sahanaz AI 的**公开测试分发仓库**，不是源码仓库或许可服务器。
 
-## 用户下载
+## 公测状态
 
-- [Releases / 测试版公告与下载](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases)
-- 下载经过发布方代码签名的 `SahanazBootstrapper.exe`。
-- 启动器读取已发布的 Beta Release 公告、检查本地文件并按需下载缺失或损坏的发行资源。
-- 首次安装需要发布方签名的 `SahanazSetup.exe` 完成 Windows 服务安装；**不能通过复制文件绕过安装或授权流程**。
-- 运行时仍需通过 Sahanaz 服务端许可和本机 Broker 校验。GitHub 无权授予使用权限。
+**尚未发布可安装的 Beta Release。** 当前正在完成 Windows 安装器、独立 Broker 服务绑定、签名分包与全新机器安装验收。下载页：<https://github.com/Sahanaz1337/Sahanaz1337_AI/releases>。
 
-**尚未发布首个可安装 Beta Release。不要把本仓库里的示例或空资产视为正式安装包。**
+## 用户使用方式（正式发布之后）
 
-## 版本分发约定
+1. 下载并运行拥有有效 Windows Authenticode 签名的 `SahanazBootstrapper.exe`。
+2. 启动器读取 GitHub Beta Release 公告（名称、日期、更新说明），使用编译进 EXE 的发行公钥验证签名清单。
+3. 按 SHA-256 校验本地文件；只下载缺失/损坏文件所在的压缩分包 `sha256-<digest>.zip`；验证 ZIP 本身及每个解压文件。
+4. 使用独立签名的 `SahanazSetup.exe` 在管理员许可后安装或修复到 `C:\Program Files\Sahanaz Security Open Beta`。安装器会二次验签清单，并事务化部署 Beta 专用 Windows Broker 服务。
+5. 实际产品运行仍需经过 Sahanaz Broker/Guard/Runtime 和服务端授权。**下载文件不代表获得卡密或运行许可。**
 
-- **Beta Release**：`v0.9.0-beta.1`、`v0.9.0-beta.2` 等，均设置 GitHub `prerelease=true`。
-- 发行清单：`manifest.json`（含 `schema`、`channel=beta`、`version`、`sequence`、`installer`、各文件的相对路径、SHA-256、长度、Release Asset 名）。
-- 发行签名：`manifest.sig`，对 `manifest.json` 原始 UTF-8 字节进行 **RSA-PSS SHA-256** 签名，启动器内置匹配的公钥。
-- 实际文件：用 `sha256-<digest>.bin` 命名的 Release Assets，由**已签名的清单**映射到正确安装相对路径。
-- 公告：直接读取 GitHub Release 的 `name`、`published_at` 和 `body`。
-- 下载失败：安全停止，绝不把不完整、未验签的文件交给安装器。
-- **私钥、签名证书、源代码、服务端配置、卡密和用户个人数据禁止上传公开仓库。**
+## 发布协议 v2
 
-[发行规范与操作步骤](docs/RELEASE_PROTOCOL.md)
+- **公告**直接来源于 GitHub 的 Beta Release 页面，而不是 `/releases/latest`（GitHub 的 latest 不含 prerelease）。
+- **已签名清单**：`manifest.json` + `manifest.sig`，RSA-PSS SHA-256。
+- **资源包**：约 128 MiB 未压缩分组的 ZIP，按 `sha256-<ZIP_SHA256>.zip` 命名，受清单签名和 SHA-256 双重保护。
+- **版本**：`v0.9.0-beta.1`、`v0.9.0-beta.2` 等；未完成的 Release 保持 Draft，不对外显示。
+- **安装隔离**：不覆盖现有 QA 安装，Beta 独立安装目录及 Broker 服务。
+- **公开安全边界**：禁止上传代码签名私钥、Publisher 种子、卡密数据库、私有源码、服务器配置、SSH 凭据、个人日志或未经审核的用户数据。
 
-## 服务及安全边界
+[发行与安全协议](docs/RELEASE_PROTOCOL.md)
 
-所有文件从 GitHub 下载并不代表它们被授权运行：发行文件需要清单签名与文件哈希一致；正式 Windows 安装器还应保持现有 Authenticode、Broker/Guard/Runtime 绑定与服务端授权验证。用户配置、账号凭据与本机日志不属于 GitHub 发布资产。
-
-本仓库用于测试分发。如尚未有 Release，请等待发布方公告。
+正式 Release 发布后，这里才会提供可用的公测 EXE 和更新说明。
