@@ -1,5 +1,8 @@
 # Sahanaz AI — Open Beta
 
+> **2026-11-28 发行状态回读**：本次检查未发现已发布的 Beta Release；私有签名安装测试不等于公开可下载。详见 [最新公开发行状态交接](docs/HANDOVER_PUBLIC_RELEASE_STATUS_20261128.md)。
+
+
 这是 Sahanaz AI 的**公开测试分发仓库**，不是源码仓库或许可服务器。
 
 ## 公测状态
