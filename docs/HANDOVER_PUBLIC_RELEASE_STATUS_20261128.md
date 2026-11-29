@@ -1,5 +1,7 @@
 # Sahanaz AI 公测分发状态与交接（2026-11-28）
 
+> **2026-11-29 更新：** 下文是 2026-11-28 的历史状态。当前公开版是 [v0.9.1-beta.8](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/tag/v0.9.1-beta.8)，包含可下载入口 EXE、RSA-PSS 清单和 9 个分包。干净 Windows 10 虚拟机已完成公开入口下载、点击 Download、安装与 Broker 服务启动。Beta8 第一方 PE 未使用 Windows Authenticode 证书；真实授权 Load 仍待单独验收。请以 [首页](../README.md) 和 [发行协议](RELEASE_PROTOCOL.md) 的当前说明为准。
+
 > 本文是公开仓库的**非敏感发行状态**。三仓库完整工程交接、业务源码、签名构建输入、服务器故障细节与 Windows 私有回执仅归档在私有 Delivery 和 Security Core 各自的 Docs。公开仓库仅保留用户可知的发行协议、未来下载状态及所需验收层级，不发布任何私人测试数据、许可证、设备身份、私钥、签名种子或内部工作目录。
 
 ## 这个仓库是什么
