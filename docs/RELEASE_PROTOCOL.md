@@ -1,6 +1,6 @@
 # Sahanaz Open Beta — Release v2 分包发行协议
 
-**当前状态（2026-11-29）：[v0.9.1-beta.8](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/tag/v0.9.1-beta.8) 已公开。** 它是 RSA-PSS 完整性保护的无 Windows Authenticode 签名公测版；真实授权 Load 与更广泛设备兼容性另行验收。
+**当前状态（2026-11-29）：Beta8 因 Broker 缺少编译期云端 Issuer 参数，已退回 Draft 并暂停公开下载。** 修复版将重新绑定原生模块、重新签发 RSA-PSS 包并通过授权联测后发布。
 
 ## Release 公告与标签
 
