@@ -1,13 +1,15 @@
-# Sahanaz AI — Open Beta
+# Sahanaz AI
 
-这是公开测试版的下载仓库。**2026-11-29：Beta8 因 Broker 云端 Issuer 编译参数缺失已暂停分发，正在重新构建并验收。**
+## Version V1.0.0
 
-## 下载和安装
+Sahanaz AI 的 Windows x64 发行仓库。
 
-公开下载暂时关闭。修复版验收后，新的 Release 会提供 `SahanazBootstrapper.exe`。原版 Loader 的 Download 链此前已完成干净 Windows 10 虚拟机安装测试，但 Beta8 的真实 Load 被本机 Broker 配置缺失阻断。
+[下载 SahanazLauncher.exe](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/download/v0.9.1-beta.47/Sahanaz-Beta47-Launcher.exe) · [查看更新日志](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/latest)
 
-Beta8 的第一方 Windows EXE/DLL/PYD **没有 Windows Authenticode 代码签名**，Windows 可能提示未知发布者。此版使用 RSA-PSS 签名清单、逐文件 SHA-256、原生模块哈希绑定和 Publisher Ed25519 清单进行发行完整性校验。RSA-PSS 清单签名不是 Windows 代码签名证书。
+运行启动器后，按界面提示安装或更新。安装和修复所需分包由启动器自动下载并校验。启动功能需要有效许可证及设备授权。
 
-公开入口 → Download → 分包校验 → 安装 → Broker 服务运行 → 已安装 Loader 打开，已在干净 Windows 10 虚拟机验证。使用 **Load** 仍需有效卡密、真实服务器授权和设备策略；下载或安装不授予许可证。修复版需要通过真实授权验收后才恢复公开分发。
+## 发行与校验
 
-本仓库只存放公开分发文件与协议，不包含产品源码、授权服务器或私钥。详见 [发行协议](docs/RELEASE_PROTOCOL.md)。
+发行清单使用 RSA-PSS 与 ML-DSA-65 签名，安装程序通过 SHA-256 核对分包和文件。Windows 的发布者提示由 Authenticode 代码签名决定。
+
+本仓库提供 Windows 发行文件。[发行协议](docs/RELEASE_PROTOCOL.md)
