@@ -4,7 +4,7 @@
 
 Sahanaz AI 的 Windows x64 发行仓库。
 
-[下载 SahanazLauncher.exe](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/download/v0.9.1-beta.47/Sahanaz-Beta47-Launcher.exe) · [查看更新日志](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/latest)
+[下载 SahanazLauncher.exe](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/download/v0.9.1-beta.48/Sahanaz-Beta48-Launcher.exe) · [查看更新日志](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/latest)
 
 运行启动器后，按界面提示安装或更新。安装和修复所需分包由启动器自动下载并校验。启动功能需要有效许可证及设备授权。
 
