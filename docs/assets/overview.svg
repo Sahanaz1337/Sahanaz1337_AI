@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title">
+  <title id="title">Sahanaz AI · Release Center</title>
+  <defs>
+    <linearGradient id="base" x2="100%" y2="40%">
+      <stop stop-color="#0B1425"/><stop offset=".48" stop-color="#101D34"/><stop offset="1" stop-color="#1C3972"/>
+    </linearGradient>
+    <linearGradient id="crest" x2="95%" y2="15%">
+      <stop stop-color="#8FB5FF" stop-opacity="0"/><stop offset=".6" stop-color="#8FB5FF"/><stop offset="1" stop-color="#D4E5FF"/>
+    </linearGradient>
+    <clipPath id="edge"><rect width="1200" height="210" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="210" fill="url(#base)"/>
+    <g fill="none" stroke="url(#crest)" stroke-width="1.6">
+    <path d="M520 229 C705 204 804 -129 1230 135" opacity="0.180"/>
+    <path d="M523 226 C708 191 811 -108 1230 127" opacity="0.206"/>
+    <path d="M526 223 C711 178 818 -87 1230 119" opacity="0.232"/>
+    <path d="M529 220 C714 165 825 -66 1230 111" opacity="0.258"/>
+    <path d="M532 217 C717 152 832 -45 1230 103" opacity="0.284"/>
+    <path d="M535 214 C720 139 839 -24 1230 95" opacity="0.310"/>
+    <path d="M538 211 C723 126 846 -3 1230 87" opacity="0.336"/>
+    <path d="M541 208 C726 113 853 18 1230 79" opacity="0.362"/>
+    <path d="M544 205 C729 100 860 39 1230 71" opacity="0.388"/>
+    <path d="M547 202 C732 87 867 60 1230 63" opacity="0.414"/>
+    <path d="M550 199 C735 74 874 81 1230 55" opacity="0.440"/>
+    <path d="M553 196 C738 61 881 102 1230 47" opacity="0.466"/>
+    <path d="M556 193 C741 48 888 123 1230 39" opacity="0.492"/>
+    <path d="M559 190 C744 35 895 144 1230 31" opacity="0.518"/>
+    <path d="M562 187 C747 22 902 165 1230 23" opacity="0.544"/>
+    <path d="M565 184 C750 9 909 186 1230 15" opacity="0.570"/>
+    <path d="M568 181 C753 -4 916 207 1230 7" opacity="0.596"/>
+    <path d="M571 178 C756 -17 923 228 1230 -1" opacity="0.622"/>
+    <path d="M574 175 C759 -30 930 249 1230 -9" opacity="0.648"/>
+    <path d="M577 172 C762 -43 937 270 1230 -17" opacity="0.674"/>
+    <path d="M580 169 C765 -56 944 291 1230 -25" opacity="0.700"/>
+    <path d="M583 166 C768 -69 951 312 1230 -33" opacity="0.726"/>
+    <path d="M586 163 C771 -82 958 333 1230 -41" opacity="0.752"/>
+    </g>
+    <g transform="translate(54 54)">
+      <path fill="#D4E5FF" d="M26 0H111L92 22H37L29 32L48 48H15L0 35Z"/>
+      <path fill="#8FB5FF" d="M85 100H0L19 78H74L82 68L63 52H96L111 65Z"/>
+      <path fill="#8FB5FF" d="M39 32H72L91 48H58Z"/>
+      <path fill="#D4E5FF" d="M20 52H53L72 68H39Z"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+      <text x="200" y="111" font-size="75" letter-spacing="-2" fill="#F5F9FF">Sahanaz AI</text>
+      <text x="205" y="153" font-size="23" letter-spacing="5" fill="#8FB5FF">RELEASE CENTER</text>
+    </g>
+  </g>
+</svg>

@@ -1,17 +1,28 @@
-# Sahanaz AI · Windows x64
+![Sahanaz AI · Release Center](docs/assets/overview.svg)
 
-[最新发行版](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/latest) · [全部版本](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases) · [发行与校验说明](docs/RELEASE_PROTOCOL.md)
+[版本记录](CHANGELOG.md)　·　[文档中心](docs/README.md)　·　[问题反馈](SUPPORT.md)　·　[隐私与安全](SECURITY.md)
 
-2026-12-26 核对的最新发行版为 [Beta72](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/tag/v0.9.1-beta.72)，标签为 `v0.9.1-beta.72`。后续更新以最新发行页为准。
+# Sahanaz AI 发行中心
 
-## 选择发行文件
+Windows x64 用户可以在这里查阅公开版本、核对文件信息和提交使用反馈。
 
-初次安装时，在对应版本的 Assets 中选择名称以 `-Launcher.exe` 结尾的启动器。Beta72 的文件名为 `Sahanaz-Beta72-Launcher.exe`。启动器按清单下载和校验所需分包。GitHub 自动生成的 Source code 压缩包只包含这个仓库的文档。
+## 当前公开版本
 
-安装、更新与修复使用同一版本的清单和分包。运行需要有效许可证及设备授权。Beta72 的发布说明将服务端启用与真实会话验收列为发布后的工作。
+| 版本 | 发行日期 | 发行标签 |
+| --- | --- | --- |
+| [**Beta72**](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/tag/v0.9.1-beta.72) | 2026-12-22 | `v0.9.1-beta.72` |
 
-## 反馈安装问题
+2026-12-26 核对。后续版本以 [GitHub Releases](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/latest) 为准。Beta72 的发行说明将服务端启用与真实会话验收列为发布后的工作。
 
-请提供发行标签、Windows 版本、出错步骤和界面显示的错误码。公开反馈前请遮盖许可证、个人目录、设备标识与日志中的私人信息。
+## 常用入口
 
-[2026 年 11 月公测记录](docs/HANDOVER_PUBLIC_RELEASE_STATUS_20261128.md)保存当时的发行状态。
+| 你想查什么 | 入口 |
+| --- | --- |
+| 当前及以前版本的发行说明 | [最近四版](CHANGELOG.md) · [全部版本](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases) |
+| 版本标签、文件清单与校验信息 | [发行与校验说明](docs/RELEASE_PROTOCOL.md) |
+| 相同问题是否已有记录 | [查找反馈](https://github.com/Sahanaz1337/Sahanaz1337_AI/issues) · [提交问题](SUPPORT.md) |
+| 页面有错字、失效链接或过期信息 | [报告文档问题](https://github.com/Sahanaz1337/Sahanaz1337_AI/issues/new?template=docs.yml) |
+
+GitHub 自动生成的 Source code 压缩包包含本仓库的文档和模板。使用产品需要有效许可证与设备授权。公开反馈请移除许可证、设备标识及个人信息。
+
+[文档贡献](CONTRIBUTING.md) · [历史公测记录](docs/HANDOVER_PUBLIC_RELEASE_STATUS_20261128.md)

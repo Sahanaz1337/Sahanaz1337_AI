@@ -1,6 +1,6 @@
 # Windows x64 发行与校验
 
-[返回首页](../README.md) · [最新发行页](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/latest) · [Beta72 发行记录](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/tag/v0.9.1-beta.72)
+[文档中心](README.md) · [反馈指南](../SUPPORT.md) · [最新发行页](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/latest) · [Beta72 发行记录](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/tag/v0.9.1-beta.72)
 
 ## 如何核对版本
 

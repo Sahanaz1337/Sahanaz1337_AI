@@ -1,0 +1,25 @@
+name: 文档勘误
+description: 报告过期说明、错字或失效链接。
+title: "[文档] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: 请只填写公开信息，移除私人链接中的参数和个人资料。
+  - type: input
+    id: page
+    attributes:
+      label: 页面与章节
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: 原文或失效链接
+      description: 若涉及特定版本，请同时填写发行标签。
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建议内容与公开依据
