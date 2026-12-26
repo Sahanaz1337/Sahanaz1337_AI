@@ -1,36 +1,36 @@
-# Sahanaz AI — 发行协议
+# Windows x64 发行与校验
 
-## Version V1.0.0
+[返回首页](../README.md) · [最新发行页](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/latest) · [Beta72 发行记录](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/tag/v0.9.1-beta.72)
 
-本仓库提供 Windows x64 正式发行文件。请通过 [最新发行页面](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases/latest) 获取启动器。
+## 如何核对版本
 
-## 安装与更新
+发行标签、启动器和分包使用同一批次。2026-12-26 核对的 Beta72 标签为 `v0.9.1-beta.72`，该页面列出 22 个上传的文件。下表记录这一版的文件名与数量，其他版本以各自清单为准。
 
-- 普通安装仅需下载发行页面显示的 `SahanazLauncher.exe`。
-- 启动器按需自动下载 10 个安装分包，并对安装及修复所需文件进行完整性校验。
-- 需要管理员权限的安装操作由 Windows UAC 提示授权。
-- 安装、更新和修复均使用正式发行清单；不需要用户安装编译工具。
+| 文件 | 数量 | 用途 |
+| --- | ---: | --- |
+| `Sahanaz-Beta72-Launcher.exe` | 1 | 安装、更新和修复入口 |
+| `Sahanaz-Beta72-Package-01.zip` 至 `Sahanaz-Beta72-Package-19.zip` | 19 | 启动器按需获取的分包 |
+| `manifest.json` | 1 | 版本、分包和文件清单 |
+| `manifest.sig` | 1 | 清单的分离签名 |
 
-## 发行资产
+## 核对下载文件
 
-| 展示名称 | 用途 |
-| --- | --- |
-| SahanazLauncher.exe | Windows 启动器 |
-| Sahanaz-Package-01.zip 至 Sahanaz-Package-10.zip | 安装与修复分包 |
-| manifest.json | 签名发行清单 |
-| manifest.sig | 分离发行签名 |
+在下载目录打开 PowerShell，计算启动器的 SHA-256。
 
-公开展示名称与内部签名发行标识分离。自动更新使用签名清单规定的文件名和版本标识，不应手动重命名分包或修改清单。
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Sahanaz-Beta72-Launcher.exe
+```
 
-## 安全校验
+GitHub 为 Beta72 启动器登记的文件大小为 120,836,096 字节，SHA-256 为
 
-- 使用 RSA-PSS 和 ML-DSA-65 验证发行清单。
-- 使用 SHA-256 验证分包及文件的完整性。
-- 安装器在安装前再次进行校验；校验失败不得继续安装。
-- 发行签名与 Windows Authenticode 发布者身份验证是不同机制。
+```text
+e37a7cbe1c74e6ea87d88c809885fec96bc9b7a693e3b82265a99f9ca93193b9
+```
 
-## 授权
+这个值来自 GitHub 发行资产元数据，仅适用于上述文件。若摘要不同，请核对发行标签并从该版发行页重新获取文件。保留原文件名，由启动器处理分包和修复。
 
-GitHub 仅用于发行文件的公开分发。程序运行仍需要有效许可证及设备授权，授权结果由服务端验证。下载文件不代表已获得使用权限。
+## 安装器与授权
 
-发行私钥、资产密钥、用户许可证和私有构建资料不属于公共发行内容。
+发行协议规定使用 RSA-PSS、ML-DSA-65 校验发行清单，使用 SHA-256 核对分包和文件。校验失败时应中止安装。Windows 显示的发布者信息由 Authenticode 签名决定。需要管理员权限的操作会触发 UAC 提示。
+
+运行授权由服务端单独确认。公开页面只记录发行文件及版本说明。反馈问题时请勿附带许可证、设备凭据、登录令牌或个人完整日志。

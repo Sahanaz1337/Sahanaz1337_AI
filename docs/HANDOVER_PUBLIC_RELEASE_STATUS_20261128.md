@@ -1,5 +1,7 @@
 # Sahanaz AI 公测分发状态与交接（2026-11-28）
 
+> 历史档案 · 本页保留 2026-11-28 至 11-29 的 Beta8 记录。现行文件和校验方法见[发行说明](RELEASE_PROTOCOL.md)，后续版本见[发行列表](https://github.com/Sahanaz1337/Sahanaz1337_AI/releases)。
+
 > **2026-11-29 更新：** 下文是 2026-11-28 的历史状态。Beta8 曾完成公开入口下载、点击 Download、安装与 Broker 服务启动，但真实 Load 发现 Broker 编译期云端 Issuer 参数缺失，已退回 Draft 暂停分发。修复版正在重建和验收。Beta8 第一方 PE 未使用 Windows Authenticode 证书。请以 [首页](../README.md) 和 [发行协议](RELEASE_PROTOCOL.md) 的当前说明为准。
 
 > 本文是公开仓库的**非敏感发行状态**。三仓库完整工程交接、业务源码、签名构建输入、服务器故障细节与 Windows 私有回执仅归档在私有 Delivery 和 Security Core 各自的 Docs。公开仓库仅保留用户可知的发行协议、未来下载状态及所需验收层级，不发布任何私人测试数据、许可证、设备身份、私钥、签名种子或内部工作目录。
